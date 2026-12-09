@@ -17,7 +17,7 @@ medical_db = {
   "description": "A neurological disorder characterized by the inability to perform learned (familiar) movements on command, even though the command is understood and there is a willingness to perform the movement.",
   "symptoms": [
     "Instruction-Set Fragmentation: Inability to execute a multi-step 'Script' (e.g., 'Fold a letter, put it in an envelope')",
-    "Object-Mapping Error (Ideational): Attempting to use 'Peripherals' for the wrong 'Process' (e.g., using a spoon to write)",
+   "Object-Mapping Error (Ideational): Attempting to use 'Peripherals' for the wrong 'Process' (e.g., using a spoon to write)",
     "Spatial-Vector Failure (Ideomotor): The 'User' knows the goal but the 'Pathfinding' for the limb is clumsy and non-linear",
     "Verbal-Execution Lag: The 'Speech Actuators' fail to coordinate the 'Complex Sequential Logic' of phonemes",
     "Command-Line Timeout: Purposeful 'Input' fails, but 'Autonomous/Reflexive' movements may still trigger successfully"
